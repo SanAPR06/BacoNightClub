@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Normas — Baco Club</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <a class="whatsapp-btn" href="https://wa.me/1234567890" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <nav class="nav">
+    <div class="nav__left">
+      <a href="index.html" class="nav__logo">BACO CLUB</a>
+      <div class="nav__countdown">
+        <span class="nav__countdown-label">Noche Griega</span>
+        <div class="nav__countdown-timer">
+          <span id="cd-dias">00</span><small>d</small>
+          <span class="nav__cd-sep">:</span>
+          <span id="cd-horas">00</span><small>h</small>
+          <span class="nav__cd-sep">:</span>
+          <span id="cd-min">00</span><small>m</small>
+          <span class="nav__cd-sep">:</span>
+          <span id="cd-seg">00</span><small>s</small>
+        </div>
+      </div>
+    </div>
+    <ul class="nav__links">
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="menu.html">Carta</a></li>
+      <li><a href="vip.html">VIP</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="dresscode.html" class="active">Normas</a></li>
+      <li><a href="reservas.html">Reservas</a></li>
+    </ul>
+    <a href="reservas.html" class="nav__cta">Reservar Mesa</a>
+    <button class="nav__burger" id="burger" aria-label="Menú">&#9776;</button>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero__content">
+      <div class="section__label">— Estándar Baco —</div>
+      <h1 class="page-hero__title">Normas</h1>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section__label">— Política de vestimenta —</div>
+    <h2 class="section__title">Viste la noche</h2>
+    <p class="section__desc">En Baco Club creemos que la elegancia es parte de la experiencia. Nuestro estándar de vestimenta garantiza el ambiente exclusivo que nos distingue.</p>
+
+    <div class="dresscode__grid">
+      <div class="dresscode__col dresscode__col--yes">
+        <h4>Permitido</h4>
+        <ul>
+          <li>Vestido formal o de noche</li>
+          <li>Traje o blazer con pantalón oscuro</li>
+          <li>Camisa con pantalón elegante</li>
+          <li>Tacones, mocasines o zapato formal</li>
+          <li>Accesorios y joyería</li>
+          <li>Abrigo o gabardina elegante</li>
+        </ul>
+      </div>
+      <div class="dresscode__divider"></div>
+      <div class="dresscode__col dresscode__col--no">
+        <h4>No permitido</h4>
+        <ul>
+          <li>Ropa deportiva o casual</li>
+          <li>Tenis o zapatillas deportivas</li>
+          <li>Shorts o bermudas</li>
+          <li>Gorras o accesorios deportivos</li>
+          <li>Camisetas sin mangas o de equipos</li>
+          <li>Ropa con estampados agresivos</li>
+        </ul>
+      </div>
+    </div>
+    <p class="dresscode__note">La administración se reserva el derecho de admisión. En eventos especiales aplica dress code formal estricto indicado en cada evento.</p>
+  </section>
+
+  <section class="section dark-section">
+    <div class="section__label">— Políticas generales —</div>
+    <h2 class="section__title">Políticas del club</h2>
+    <div class="policies">
+      <div class="policy">
+        <span class="policy__num">01</span>
+        <h4>Edad mínima</h4>
+        <p>Acceso exclusivo para mayores de 21 años. Se requiere identificación oficial vigente en la entrada.</p>
+      </div>
+      <div class="policy">
+        <span class="policy__num">02</span>
+        <h4>Reservaciones</h4>
+        <p>Las mesas deben reservarse con al menos 48 horas de anticipación. Las reservas sin confirmación se liberan a las 11pm.</p>
+      </div>
+      <div class="policy">
+        <span class="policy__num">03</span>
+        <h4>Consumo mínimo</h4>
+        <p>Las mesas VIP requieren consumo mínimo establecido según el paquete. Sin reserva, consumo mínimo de $20 por persona en barra.</p>
+      </div>
+      <div class="policy">
+        <span class="policy__num">04</span>
+        <h4>Fotografía</h4>
+        <p>Se permite fotografía personal. Fotografía profesional o comercial requiere autorización previa de la administración.</p>
+      </div>
+      <div class="policy">
+        <span class="policy__num">05</span>
+        <h4>Valet Parking</h4>
+        <p>Servicio disponible jueves, viernes y sábados. Incluido con reserva VIP · $5 con reserva normal · $8 sin reserva.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section__label">— Acceso sin reserva —</div>
+    <h2 class="section__title">Política de entrada</h2>
+    <p class="section__desc">Reservar tu mesa garantiza la mejor experiencia. Si vienes sin reserva, aplica la siguiente política:</p>
+    <div class="entry-table">
+      <div class="entry-table__head">
+        <div class="entry-table__cell"></div>
+        <div class="entry-table__cell">Antes de 12am</div>
+        <div class="entry-table__cell">12am — 2am</div>
+        <div class="entry-table__cell">Después de 2am</div>
+      </div>
+      <div class="entry-table__row">
+        <div class="entry-table__cell entry-table__cell--label">Con reserva VIP</div>
+        <div class="entry-table__cell" data-label="Antes de 12am"><span class="entry-badge entry-badge--free">Entrada libre</span></div>
+        <div class="entry-table__cell" data-label="12am — 2am"><span class="entry-badge entry-badge--free">Entrada libre</span></div>
+        <div class="entry-table__cell" data-label="Después de 2am"><span class="entry-badge entry-badge--free">Entrada libre</span></div>
+      </div>
+      <div class="entry-table__row">
+        <div class="entry-table__cell entry-table__cell--label">Con reserva normal</div>
+        <div class="entry-table__cell" data-label="Antes de 12am"><span class="entry-badge entry-badge--free">Entrada libre</span></div>
+        <div class="entry-table__cell" data-label="12am — 2am"><span class="entry-badge entry-badge--free">Entrada libre</span></div>
+        <div class="entry-table__cell" data-label="Después de 2am"><span class="entry-badge entry-badge--free">Entrada libre</span></div>
+      </div>
+      <div class="entry-table__row">
+        <div class="entry-table__cell entry-table__cell--label">Sin reserva</div>
+        <div class="entry-table__cell" data-label="Antes de 12am">Cover $15<br><small>+ mínimo $20 barra</small></div>
+        <div class="entry-table__cell" data-label="12am — 2am">Cover $20</div>
+        <div class="entry-table__cell" data-label="Después de 2am"><small>A discreción del portero</small></div>
+      </div>
+      <div class="entry-table__row">
+        <div class="entry-table__cell entry-table__cell--label">En lista</div>
+        <div class="entry-table__cell" data-label="Antes de 12am"><span class="entry-badge entry-badge--list">Gratis o $5</span></div>
+        <div class="entry-table__cell" data-label="12am — 2am">Cover $10</div>
+        <div class="entry-table__cell" data-label="Después de 2am"><span class="entry-badge entry-badge--closed">Lista cerrada</span></div>
+      </div>
+    </div>
+    <div class="entry-highlight">
+      <span class="entry-badge entry-badge--free">Jueves · Free Cover</span>
+      <span>Los jueves todos entran sin cover. Aplica consumo mínimo de $20 en barra para quienes no tienen mesa reservada.</span>
+    </div>
+    <p class="dresscode__note">La administración se reserva el derecho de admisión en todo momento independientemente de la hora o modalidad de acceso.</p>
+  </section>
+
+  <div class="cta-banner">
+    <div class="cta-banner__inner">
+      <h2>¿Listo para vivir la experiencia?</h2>
+      <p>Reserva tu mesa y asegura tu lugar en la próxima noche.</p>
+      <a href="reservas.html" class="btn btn--primary">Reservar Mesa</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <a href="index.html" class="footer__logo">BACO CLUB</a>
+    <p class="footer__tagline">Donde la noche cobra vida</p>
+    <div class="footer__links">
+      <a href="eventos.html">Eventos</a>
+      <a href="galeria.html">Galería</a>
+      <a href="dresscode.html">Normas</a>
+      <a href="reservas.html">Reservas</a>
+    </div>
+    <div class="footer__social">
+      <a href="#">Instagram</a>
+      <a href="#">WhatsApp</a>
+      <a href="#">Spotify</a>
+    </div>
+    <p class="footer__copy">&copy; 2026 Baco Club. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
