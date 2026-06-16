@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservas — Baco Club</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <a class="whatsapp-btn" href="https://wa.me/1234567890" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <nav class="nav">
+    <div class="nav__left">
+      <a href="index.html" class="nav__logo">BACO CLUB</a>
+      <div class="nav__countdown">
+        <span class="nav__countdown-label">Noche Griega</span>
+        <div class="nav__countdown-timer">
+          <span id="cd-dias">00</span><small>d</small>
+          <span class="nav__cd-sep">:</span>
+          <span id="cd-horas">00</span><small>h</small>
+          <span class="nav__cd-sep">:</span>
+          <span id="cd-min">00</span><small>m</small>
+          <span class="nav__cd-sep">:</span>
+          <span id="cd-seg">00</span><small>s</small>
+        </div>
+      </div>
+    </div>
+    <ul class="nav__links">
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="menu.html">Carta</a></li>
+      <li><a href="vip.html">VIP</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="dresscode.html">Normas</a></li>
+      <li><a href="reservas.html" class="active">Reservas</a></li>
+    </ul>
+    <a href="reservas.html" class="nav__cta">Reservar Mesa</a>
+    <button class="nav__burger" id="burger" aria-label="Menú">&#9776;</button>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero__content">
+      <div class="section__label">— Contáctanos —</div>
+      <h1 class="page-hero__title">Reservas</h1>
+    </div>
+  </div>
+
+  <section class="section reservas-page">
+    <div class="reservas-grid">
+
+      <div class="reservas-info">
+        <div class="section__label">— Información —</div>
+        <h2 class="section__title" style="text-align:left; margin-bottom:2rem;">Planifica tu noche</h2>
+        <div class="ubicacion__item">
+          <span class="ubicacion__label">Dirección</span>
+          <span class="ubicacion__value">Av. Principal 123, Zona Rosa</span>
+        </div>
+        <div class="ubicacion__item">
+          <span class="ubicacion__label">Horario</span>
+          <span class="ubicacion__value">Viernes y Sábados · 9pm — 4am</span>
+        </div>
+        <div class="ubicacion__item">
+          <span class="ubicacion__label">Teléfono</span>
+          <span class="ubicacion__value">+1 (000) 000-0000</span>
+        </div>
+        <div class="ubicacion__item">
+          <span class="ubicacion__label">Correo</span>
+          <span class="ubicacion__value">reservas@bacoclub.com</span>
+        </div>
+        <div class="ubicacion__item" style="border-bottom:none;">
+          <span class="ubicacion__label">Confirmación</span>
+          <span class="ubicacion__value">Te contactamos en menos de 24h por WhatsApp o llamada.</span>
+        </div>
+
+        <div class="ubicacion__map" style="margin-top:2rem;">
+          <div class="map-placeholder">
+            <span>Zona Rosa</span>
+            <small>Agrega tu Google Maps embed aquí</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="reservas-form-wrap">
+        <div class="section__label">— Formulario —</div>
+        <h2 class="section__title" style="text-align:left; margin-bottom:1.5rem;">Reservar Mesa</h2>
+
+        <!-- SELECTOR DE PAQUETE -->
+        <div class="pkg-selector">
+          <p class="pkg-selector__label">Tipo de reserva</p>
+          <div class="pkg-options">
+            <button type="button" class="pkg-option active" data-pkg="normal" data-min="">
+              <span class="pkg-option__name">Mesa Normal</span>
+              <span class="pkg-option__price">Sin mínimo</span>
+            </button>
+            <button type="button" class="pkg-option" data-pkg="dionisio" data-min="Paquete Dionisio — consumo mínimo $150 (hasta 4 personas)">
+              <span class="pkg-option__tier">Nivel I</span>
+              <span class="pkg-option__name">Dionisio</span>
+              <span class="pkg-option__price">desde $150</span>
+            </button>
+            <button type="button" class="pkg-option" data-pkg="olimpo" data-min="Paquete Olimpo — consumo mínimo $300 (hasta 6 personas)">
+              <span class="pkg-option__badge">Popular</span>
+              <span class="pkg-option__tier">Nivel II</span>
+              <span class="pkg-option__name">Olimpo</span>
+              <span class="pkg-option__price">desde $300</span>
+            </button>
+            <button type="button" class="pkg-option" data-pkg="baco" data-min="Paquete Baco — consumo mínimo $600 (hasta 10 personas)">
+              <span class="pkg-option__tier">Nivel III</span>
+              <span class="pkg-option__name">Baco</span>
+              <span class="pkg-option__price">desde $600</span>
+            </button>
+          </div>
+          <div class="pkg-note" id="pkgNote" style="display:none;"></div>
+        </div>
+
+        <form class="form" id="reservaForm">
+          <input type="hidden" id="paquete" name="paquete" value="Mesa Normal" />
+          <div class="form__row">
+            <div class="form__group">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+            </div>
+            <div class="form__group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+58 000 0000000" required />
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="fecha">Fecha</label>
+              <input type="date" id="fecha" name="fecha" required />
+            </div>
+            <div class="form__group">
+              <label for="personas">Número de personas</label>
+              <select id="personas" name="personas" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="2">2 personas</option>
+                <option value="4">4 personas</option>
+                <option value="6">6 personas</option>
+                <option value="8">8 personas</option>
+                <option value="10+">10+ personas</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="evento">Evento de interés</label>
+            <select id="evento" name="evento">
+              <option value="" disabled selected>Selecciona (opcional)</option>
+              <option>Noche Griega — 20 Jun</option>
+              <option>Viernes Dorado — 27 Jun</option>
+              <option>Gran Gala Baco — 04 Jul</option>
+              <option>Noche de Verano — 11 Jul</option>
+            </select>
+          </div>
+          <div class="form__group" id="bebidasGroup" style="display:none;">
+            <label>Preferencia de bebida</label>
+            <div class="bebida-options">
+              <label class="bebida-opt"><input type="radio" name="bebida" value="Ron" /> Ron</label>
+              <label class="bebida-opt"><input type="radio" name="bebida" value="Vodka" /> Vodka</label>
+              <label class="bebida-opt"><input type="radio" name="bebida" value="Whisky" /> Whisky</label>
+              <label class="bebida-opt"><input type="radio" name="bebida" value="Sorpréndeme" /> Sorpréndeme</label>
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="mensaje">Mensaje opcional</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Ocasión especial, requerimientos adicionales..." rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Solicitar Reserva</button>
+          <p class="form__note">Te confirmaremos por WhatsApp o llamada en menos de 24h.</p>
+        </form>
+        <div class="form__success" id="formSuccess">
+          <div class="form__success-icon">&#10003;</div>
+          <h3>¡Reserva recibida!</h3>
+          <p>Nos pondremos en contacto contigo pronto para confirmar tu mesa.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <a href="index.html" class="footer__logo">BACO CLUB</a>
+    <p class="footer__tagline">Donde la noche cobra vida</p>
+    <div class="footer__links">
+      <a href="eventos.html">Eventos</a>
+      <a href="galeria.html">Galería</a>
+      <a href="dresscode.html">Normas</a>
+      <a href="reservas.html">Reservas</a>
+    </div>
+    <div class="footer__social">
+      <a href="#">Instagram</a>
+      <a href="#">WhatsApp</a>
+      <a href="#">Spotify</a>
+    </div>
+    <p class="footer__copy">&copy; 2026 Baco Club. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

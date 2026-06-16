@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carta — Baco Club</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <a class="whatsapp-btn" href="https://wa.me/1234567890" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <nav class="nav">
+    <div class="nav__left">
+      <a href="index.html" class="nav__logo">BACO CLUB</a>
+      <div class="nav__countdown">
+        <span class="nav__countdown-label">Noche Griega</span>
+        <div class="nav__countdown-timer">
+          <span id="cd-dias">00</span><small>d</small>
+          <span class="nav__cd-sep">:</span>
+          <span id="cd-horas">00</span><small>h</small>
+          <span class="nav__cd-sep">:</span>
+          <span id="cd-min">00</span><small>m</small>
+          <span class="nav__cd-sep">:</span>
+          <span id="cd-seg">00</span><small>s</small>
+        </div>
+      </div>
+    </div>
+    <ul class="nav__links">
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="menu.html" class="active">Carta</a></li>
+      <li><a href="vip.html">VIP</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="dresscode.html">Normas</a></li>
+      <li><a href="reservas.html">Reservas</a></li>
+    </ul>
+    <a href="reservas.html" class="nav__cta">Reservar Mesa</a>
+    <button class="nav__burger" id="burger" aria-label="Menú">&#9776;</button>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero__content">
+      <div class="section__label">— Coctelería de autor —</div>
+      <h1 class="page-hero__title">Carta</h1>
+    </div>
+  </div>
+
+  <!-- FILTROS -->
+  <div class="menu-filters">
+    <button class="menu-filter active" data-filter="all">Todo</button>
+    <button class="menu-filter" data-filter="signaturas">Signaturas</button>
+    <button class="menu-filter" data-filter="clasicos">Clásicos</button>
+    <button class="menu-filter" data-filter="ron">Ron</button>
+    <button class="menu-filter" data-filter="vodka">Vodka</button>
+    <button class="menu-filter" data-filter="whisky">Whisky</button>
+    <button class="menu-filter" data-filter="destilados">Destilados</button>
+    <button class="menu-filter" data-filter="vinos">Vinos</button>
+    <button class="menu-filter" data-filter="sin-alcohol">Sin Alcohol</button>
+  </div>
+
+  <!-- SIGNATURAS -->
+  <section class="menu-section" data-category="signaturas">
+    <div class="menu-section__header">
+      <div class="section__label">— Creaciones propias —</div>
+      <h2 class="section__title">Cócteles Signatura</h2>
+      <p class="section__desc">Elaborados por nuestros bartenders con ingredientes seleccionados y técnicas de vanguardia.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item" data-cat="signaturas">
+        <div class="menu-item__top">
+          <h3>Baco Negroni</h3>
+          <span class="menu-item__price">$10</span>
+        </div>
+        <p>Gin premium · Vermouth rosso · Campari · Twist de naranja flambeada</p>
+        <span class="menu-item__tag menu-item__tag--signature">Signature</span>
+      </div>
+      <div class="menu-item" data-cat="signaturas">
+        <div class="menu-item__top">
+          <h3>Afrodita</h3>
+          <span class="menu-item__price">$10</span>
+        </div>
+        <p>Tequila blanco · Lichi · Rosa · Limón · Agua de rosas · Sal rosa</p>
+        <span class="menu-item__tag menu-item__tag--signature">Signature</span>
+      </div>
+      <div class="menu-item" data-cat="signaturas">
+        <div class="menu-item__top">
+          <h3>Uva de Dionisio</h3>
+          <span class="menu-item__price">$11</span>
+        </div>
+        <p>Vodka · Jugo de uva negro · Lavanda · Espuma de albahaca · Sal ahumada</p>
+        <span class="menu-item__tag menu-item__tag--signature">Signature</span>
+      </div>
+      <div class="menu-item" data-cat="signaturas">
+        <div class="menu-item__top">
+          <h3>El Minotauro</h3>
+          <span class="menu-item__price">$11</span>
+        </div>
+        <p>Bourbon · Miel negra · Angostura · Ciruela ahumada · Hielo esculpido</p>
+        <span class="menu-item__tag menu-item__tag--signature">Signature</span>
+      </div>
+      <div class="menu-item" data-cat="signaturas">
+        <div class="menu-item__top">
+          <h3>Olimpo</h3>
+          <span class="menu-item__price">$12</span>
+        </div>
+        <p>Mezcal añejo · Miel de agave · Limón negro · Sal de gusano · Flor de Jamaica</p>
+        <span class="menu-item__tag menu-item__tag--signature">Signature</span>
+      </div>
+      <div class="menu-item menu-item--vip" data-cat="signaturas">
+        <div class="menu-item__top">
+          <h3>Noche Dorada</h3>
+          <span class="menu-item__price">$15</span>
+        </div>
+        <p>Cognac XO · Miel de trufa · Champagne · Polvo de oro comestible</p>
+        <span class="menu-item__tag menu-item__tag--signature">Signature · Premium</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLÁSICOS -->
+  <section class="menu-section dark-section" data-category="clasicos">
+    <div class="menu-section__header">
+      <div class="section__label">— Los de siempre —</div>
+      <h2 class="section__title">Cócteles Clásicos</h2>
+    </div>
+    <div class="menu-grid menu-grid--dark">
+      <div class="menu-item menu-item--dark" data-cat="clasicos">
+        <div class="menu-item__top">
+          <h3>Old Fashioned</h3>
+          <span class="menu-item__price">$8</span>
+        </div>
+        <p>Bourbon · Azúcar · Angostura · Twist de naranja</p>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="clasicos">
+        <div class="menu-item__top">
+          <h3>Whisky Sour</h3>
+          <span class="menu-item__price">$8</span>
+        </div>
+        <p>Whisky · Limón · Azúcar · Clara de huevo · Angostura</p>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="clasicos">
+        <div class="menu-item__top">
+          <h3>Mojito Premium</h3>
+          <span class="menu-item__price">$8</span>
+        </div>
+        <p>Ron blanco añejo · Lima · Azúcar de caña · Hierbabuena · Soda</p>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="clasicos">
+        <div class="menu-item__top">
+          <h3>Martini Seco</h3>
+          <span class="menu-item__price">$9</span>
+        </div>
+        <p>Gin · Vermouth seco · Aceitunas o twist de limón</p>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="clasicos">
+        <div class="menu-item__top">
+          <h3>Negroni</h3>
+          <span class="menu-item__price">$9</span>
+        </div>
+        <p>Gin · Vermouth rosso · Campari · Naranja</p>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="clasicos">
+        <div class="menu-item__top">
+          <h3>Espresso Martini</h3>
+          <span class="menu-item__price">$10</span>
+        </div>
+        <p>Vodka · Licor de café · Espresso doble · Espuma de café</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RON -->
+  <section class="menu-section" data-category="ron">
+    <div class="menu-section__header">
+      <div class="section__label">— Caña y barrica —</div>
+      <h2 class="section__title">Servicio de Ron</h2>
+      <p class="section__desc">Selección de rones envejecidos de las mejores destilerías del Caribe y Latinoamérica.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item" data-cat="ron">
+        <div class="menu-item__top"><h3>Havana Club 7</h3><span class="menu-item__price">$75 / botella 750ml</span></div>
+        <p>Cuba · 7 años · Tabaco suave, coco, melaza · Clásico cubano</p>
+        <span class="menu-item__tag">Añejo</span>
+      </div>
+      <div class="menu-item" data-cat="ron">
+        <div class="menu-item__top"><h3>Appleton 12 años</h3><span class="menu-item__price">$90 / botella 750ml</span></div>
+        <p>Jamaica · Naranja, jengibre, especias cálidas · Carácter frutal intenso</p>
+        <span class="menu-item__tag">Añejo</span>
+      </div>
+      <div class="menu-item" data-cat="ron">
+        <div class="menu-item__top"><h3>Ron Barceló Imperial</h3><span class="menu-item__price">$95 / botella 750ml</span></div>
+        <p>República Dominicana · Café, almendra, ciruela pasa · Gran reserva</p>
+        <span class="menu-item__tag">Gran Reserva</span>
+      </div>
+      <div class="menu-item" data-cat="ron">
+        <div class="menu-item__top"><h3>Santa Teresa 1796</h3><span class="menu-item__price">$100 / botella 750ml</span></div>
+        <p>Venezuela · Solera · Caoba, nuez moscada, frutas secas · Elegante y redondo</p>
+        <span class="menu-item__tag">Solera · Premium</span>
+      </div>
+      <div class="menu-item" data-cat="ron">
+        <div class="menu-item__top"><h3>Diplomático Reserva</h3><span class="menu-item__price">$110 / botella 750ml</span></div>
+        <p>Venezuela · 12 años · Caramelo, frutas tropicales, roble tostado</p>
+        <span class="menu-item__tag">Añejo</span>
+      </div>
+      <div class="menu-item menu-item--vip" data-cat="ron">
+        <div class="menu-item__top"><h3>Ron Zacapa 23</h3><span class="menu-item__price">$140 / botella 750ml</span></div>
+        <p>Guatemala · Solera 23 años · Miel, vainilla, chocolate oscuro · Acabado suave</p>
+        <span class="menu-item__tag">Añejo · Premium</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VODKA -->
+  <section class="menu-section dark-section" data-category="vodka">
+    <div class="menu-section__header">
+      <div class="section__label">— Pureza y carácter —</div>
+      <h2 class="section__title">Servicio de Vodka</h2>
+      <p class="section__desc">Vodkas de destilación premium, servidos fríos con acompañamiento de su elección.</p>
+    </div>
+    <div class="menu-grid menu-grid--dark">
+      <div class="menu-item menu-item--dark" data-cat="vodka">
+        <div class="menu-item__top"><h3>Ketel One</h3><span class="menu-item__price">$110 / botella 750ml</span></div>
+        <p>Holanda · Alambique de cobre · Cítrico, crujiente, acabado largo</p>
+        <span class="menu-item__tag">Premium</span>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="vodka">
+        <div class="menu-item__top"><h3>Cîroc</h3><span class="menu-item__price">$115 / botella 750ml</span></div>
+        <p>Francia · Uva mauzac blanc · Floral, fruta fresca, final limpio y elegante</p>
+        <span class="menu-item__tag">Premium</span>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="vodka">
+        <div class="menu-item__top"><h3>Absolut Elyx</h3><span class="menu-item__price">$120 / botella 750ml</span></div>
+        <p>Suecia · Destilado en alambique vintage 1921 · Sedoso, rico, con textura</p>
+        <span class="menu-item__tag">Luxury</span>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="vodka">
+        <div class="menu-item__top"><h3>Grey Goose</h3><span class="menu-item__price">$130 / botella 750ml</span></div>
+        <p>Francia · Trigo de Picardía · Limpio, fresco, ligeramente almendrado</p>
+        <span class="menu-item__tag">Premium</span>
+      </div>
+      <div class="menu-item menu-item--dark menu-item--vip" data-cat="vodka">
+        <div class="menu-item__top"><h3>Stolichnaya Elit</h3><span class="menu-item__price">$140 / botella 750ml</span></div>
+        <p>Letonia · Filtrado en frío · Cristalino, sin impurezas · El más puro de la casa</p>
+        <span class="menu-item__tag">Ultra Premium</span>
+      </div>
+      <div class="menu-item menu-item--dark menu-item--vip" data-cat="vodka">
+        <div class="menu-item__top"><h3>Beluga Gold</h3><span class="menu-item__price">$180 / botella 750ml</span></div>
+        <p>Rusia · Triple destilado · Sedoso, neutro, con nota de miel · Edición especial</p>
+        <span class="menu-item__tag">Ultra Premium</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHISKY -->
+  <section class="menu-section" data-category="whisky">
+    <div class="menu-section__header">
+      <div class="section__label">— Tierra, turba y tiempo —</div>
+      <h2 class="section__title">Servicio de Whisky</h2>
+      <p class="section__desc">Una curaduría de whiskies escoceses, irlandeses, americanos y japoneses para el paladar más exigente.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item" data-cat="whisky">
+        <div class="menu-item__top"><h3>Buffalo Trace</h3><span class="menu-item__price">$100 / botella 750ml</span></div>
+        <p>Kentucky · Bourbon · Caramelo, vainilla, roble tostado · Suave y accesible</p>
+        <span class="menu-item__tag">Bourbon</span>
+      </div>
+      <div class="menu-item menu-item--vip" data-cat="whisky">
+        <div class="menu-item__top"><h3>Redbreast 12</h3><span class="menu-item__price">$130 / botella 700ml</span></div>
+        <p>Irlanda · Single pot still · Frutas tropicales, especias, madera cremosa</p>
+        <span class="menu-item__tag">Irish Single Pot Still</span>
+      </div>
+      <div class="menu-item menu-item--vip" data-cat="whisky">
+        <div class="menu-item__top"><h3>Nikka From The Barrel</h3><span class="menu-item__price">$140 / botella 500ml</span></div>
+        <p>Japón · Blended malt · Madera, vainilla, frutas maduras · Complejidad japonesa</p>
+        <span class="menu-item__tag">Japanese Blended</span>
+      </div>
+      <div class="menu-item menu-item--vip" data-cat="whisky">
+        <div class="menu-item__top"><h3>Macallan 12 Sherry</h3><span class="menu-item__price">$160 / botella 700ml</span></div>
+        <p>Escocia · Single malt · Frutos secos, naranja, especias · Barrica de jerez</p>
+        <span class="menu-item__tag">Single Malt · Speyside</span>
+      </div>
+      <div class="menu-item menu-item--vip" data-cat="whisky">
+        <div class="menu-item__top"><h3>Lagavulin 16</h3><span class="menu-item__price">$200 / botella 700ml</span></div>
+        <p>Escocia · Islay · Turba intensa, algas, ahumado marino · Leyenda de la isla</p>
+        <span class="menu-item__tag">Single Malt · Islay</span>
+      </div>
+      <div class="menu-item menu-item--vip" data-cat="whisky">
+        <div class="menu-item__top"><h3>Glenfiddich 18</h3><span class="menu-item__price">$220 / botella 700ml</span></div>
+        <p>Escocia · 18 años · Manzana, pera, nuez tostada · Barrica de bourbon y jerez</p>
+        <span class="menu-item__tag">Single Malt · Premium</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTILADOS -->
+  <section class="menu-section dark-section" data-category="destilados">
+    <div class="menu-section__header">
+      <div class="section__label">— Selección premium —</div>
+      <h2 class="section__title">Otros Destilados</h2>
+    </div>
+    <div class="menu-grid menu-grid--dark">
+      <div class="menu-item menu-item--dark" data-cat="destilados">
+        <div class="menu-item__top">
+          <h3>Gin Botánico</h3>
+          <span class="menu-item__price">$85 / botella 700ml</span>
+        </div>
+        <p>Londres · 11 botánicos, enebro, cilantro, cardamomo</p>
+        <span class="menu-item__tag">London Dry</span>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="destilados">
+        <div class="menu-item__top">
+          <h3>Tequila Añejo</h3>
+          <span class="menu-item__price">$100 / botella 750ml</span>
+        </div>
+        <p>México · Agave maduro, roble, vainilla · 18 meses en barrica</p>
+        <span class="menu-item__tag">100% Agave</span>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="destilados">
+        <div class="menu-item__top">
+          <h3>Mezcal Artesanal</h3>
+          <span class="menu-item__price">$110 / botella 750ml</span>
+        </div>
+        <p>Oaxaca · Terroso, ahumado, cítrico · Producción pequeña</p>
+        <span class="menu-item__tag">Artesanal</span>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="destilados">
+        <div class="menu-item__top">
+          <h3>Whisky 12 años</h3>
+          <span class="menu-item__price">$120 / botella 700ml</span>
+        </div>
+        <p>Escocia · Ahumado suave, caramelo, frutas secas</p>
+        <span class="menu-item__tag">Single Malt</span>
+      </div>
+      <div class="menu-item menu-item--dark menu-item--vip" data-cat="destilados">
+        <div class="menu-item__top">
+          <h3>Ron Añejo 15 años</h3>
+          <span class="menu-item__price">$130 / botella 750ml</span>
+        </div>
+        <p>República Dominicana · Melaza, tabaco suave, coco tostado</p>
+        <span class="menu-item__tag">Premium</span>
+      </div>
+      <div class="menu-item menu-item--dark menu-item--vip" data-cat="destilados">
+        <div class="menu-item__top">
+          <h3>Cognac XO</h3>
+          <span class="menu-item__price">$200 / botella 700ml</span>
+        </div>
+        <p>Francia · Ciruela, chocolate oscuro, roble viejo · Gran cru</p>
+        <span class="menu-item__tag">Premium</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VINOS -->
+  <section class="menu-section" data-category="vinos">
+    <div class="menu-section__header">
+      <div class="section__label">— Selección del sommelier —</div>
+      <h2 class="section__title">Vinos</h2>
+    </div>
+    <div class="menu-grid menu-grid--wine">
+      <div class="menu-item menu-item--wine" data-cat="vinos">
+        <div class="menu-item__top">
+          <h3>Malbec Reserva</h3>
+          <span class="menu-item__price">$7 / copa</span>
+        </div>
+        <p>Argentina · Notas de ciruela, vainilla y especias · Taninos suaves</p>
+        <span class="menu-item__tag">Tinto</span>
+      </div>
+      <div class="menu-item menu-item--wine" data-cat="vinos">
+        <div class="menu-item__top">
+          <h3>Sauvignon Blanc</h3>
+          <span class="menu-item__price">$7 / copa</span>
+        </div>
+        <p>Chile · Cítricos, hierba fresca y maracuyá · Acidez refrescante</p>
+        <span class="menu-item__tag">Blanco</span>
+      </div>
+      <div class="menu-item menu-item--wine" data-cat="vinos">
+        <div class="menu-item__top">
+          <h3>Rosé Provence</h3>
+          <span class="menu-item__price">$8 / copa</span>
+        </div>
+        <p>Francia · Fresas silvestres, pétalos de rosa · Elegante y seco</p>
+        <span class="menu-item__tag">Rosé</span>
+      </div>
+      <div class="menu-item menu-item--wine" data-cat="vinos">
+        <div class="menu-item__top">
+          <h3>Champagne Brut</h3>
+          <span class="menu-item__price">$12 / copa</span>
+        </div>
+        <p>Francia · Brioche, manzana verde · Burbujas finas y persistentes</p>
+        <span class="menu-item__tag">Espumante · Premium</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIN ALCOHOL -->
+  <section class="menu-section dark-section" data-category="sin-alcohol">
+    <div class="menu-section__header">
+      <div class="section__label">— Para todos —</div>
+      <h2 class="section__title">Sin Alcohol</h2>
+    </div>
+    <div class="menu-grid menu-grid--dark">
+      <div class="menu-item menu-item--dark" data-cat="sin-alcohol">
+        <div class="menu-item__top">
+          <h3>Baco Libre</h3>
+          <span class="menu-item__price">$5</span>
+        </div>
+        <p>Uva negra · Jengibre · Limón · Soda · Romero</p>
+        <span class="menu-item__tag">Sin Alcohol</span>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="sin-alcohol">
+        <div class="menu-item__top">
+          <h3>Diosa del Nilo</h3>
+          <span class="menu-item__price">$6</span>
+        </div>
+        <p>Hibisco · Rosa · Lichi · Agua mineral · Espuma de coco</p>
+        <span class="menu-item__tag">Sin Alcohol</span>
+      </div>
+      <div class="menu-item menu-item--dark" data-cat="sin-alcohol">
+        <div class="menu-item__top">
+          <h3>Aqua Dorada</h3>
+          <span class="menu-item__price">$5</span>
+        </div>
+        <p>Mango · Maracuyá · Lima · Jengibre · Soda tónica premium</p>
+        <span class="menu-item__tag">Sin Alcohol</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-banner">
+    <div class="cta-banner__inner">
+      <h2>¿Listo para vivir la experiencia?</h2>
+      <p>Reserva tu mesa y asegura tu lugar en la próxima noche.</p>
+      <a href="reservas.html" class="btn btn--primary">Reservar Mesa</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <a href="index.html" class="footer__logo">BACO CLUB</a>
+    <p class="footer__tagline">Donde la noche cobra vida</p>
+    <div class="footer__links">
+      <a href="eventos.html">Eventos</a>
+      <a href="menu.html">Carta</a>
+      <a href="galeria.html">Galería</a>
+      <a href="dresscode.html">Normas</a>
+      <a href="reservas.html">Reservas</a>
+    </div>
+    <div class="footer__social">
+      <a href="#">Instagram</a>
+      <a href="#">WhatsApp</a>
+      <a href="#">Spotify</a>
+    </div>
+    <p class="footer__copy">&copy; 2026 Baco Club. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
